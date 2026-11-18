@@ -548,7 +548,14 @@
 </head>
 <body class="cyber-scanlines">
   <a class="skip-link" href="#main">Skip to main content</a>
-<div id="campaign-banner" role="status" style="background:#f59e0b;color:#0b0f1a;text-align:center;padding:8px 12px;font-weight:700;font-size:0.85rem;">&#x1F41D; Weekend intense training 14&ndash;15 Nov 2026: expect slower responses. Status and updates: <a href="https://github.com/xaviercallens/HiveMind/discussions" style="color:#0b0f1a;text-decoration:underline;">GitHub Discussions</a>.</div>
+<div id="campaign-banner" role="status" data-expires="2026-11-16" style="background:#f59e0b;color:#0b0f1a;text-align:center;padding:8px 12px;font-weight:700;font-size:0.85rem;">&#x1F41D; Weekend intense training 14&ndash;15 Nov 2026: expect slower responses. Status and updates: <a href="https://github.com/xaviercallens/HiveMind/discussions" style="color:#0b0f1a;text-decoration:underline;">GitHub Discussions</a>.</div>
+<script>
+  // Hide the campaign banner once its data-expires date (UTC, end of day) has passed.
+  (function () {
+    var b = document.getElementById('campaign-banner');
+    if (b && Date.now() > Date.parse(b.getAttribute('data-expires') + 'T23:59:59Z')) b.hidden = true;
+  })();
+</script>
   <header>
     <div class="header-top">
       <div>
