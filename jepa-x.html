@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JEPA-X v2.0.0, Reachy Mini Robotics &amp; CHALLENGE-X &bull; Project HiveMind</title>
+  <link rel="canonical" href="https://xaviercallens.github.io/HiveMindatHome.github.io/jepa-x.html" />
+  <meta name="theme-color" content="#070b18" />
+  <meta name="description" content="Explore JEPA-X v2.0.0 null-space ker(V_0) specialists, Theorem T23 6-way CPU fusion, 2-turn verifier repair, JEPA-ReachyMini-v1 robotics world model, and CHALLENGE-X1..X4." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="JEPA-X v2.0.0 &amp; Open Robotics &bull; Project HiveMind" />
+  <meta property="og:description" content="Null-space specialist AI trained against deterministic compilers, math kernels &amp; physics/robotics simulators — downloadable via Ollama &amp; Hugging Face." />
+  <meta property="og:url" content="https://xaviercallens.github.io/HiveMindatHome.github.io/jepa-x.html" />
+  <meta property="og:image" content="https://xaviercallens.github.io/HiveMindatHome.github.io/cyber-bee-poster.svg" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/cyber-bee-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand-link" href="index.html">
+        <img class="brand-logo" src="assets/img/cyber-bee-logo.svg" alt="HiveMind Cyber-Bee Logo" width="34" height="34" />
+        <span>HiveMind@home</span>
+        <span class="brand-version">v3.6.0</span>
+      </a>
+      <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-expanded="false" aria-controls="site-nav-links">Menu</button>
+      <nav id="site-nav-links" class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="jepa-x.html" class="active" aria-current="page" data-i18n="nav_jepax">JEPA-X &amp; Robotics</a>
+        <a href="benchmarks.html" data-i18n="nav_benchmarks">Benchmarks &amp; Audit</a>
+        <a href="join.html" data-i18n="nav_join">Join in 60s</a>
+        <a href="ecosystem.html" data-i18n="nav_ecosystem">Ecosystem</a>
+        <a href="hivemind_at_home_dashboard.html" data-i18n="nav_dashboard">Live Dashboard</a>
+        <a href="game.html" data-i18n="nav_game">3D Game</a>
+      </nav>
+      <div class="nav-controls">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow eyebrow-violet">JEPA-X v2.0.0 &bull; ZENODO 10.5281/zenodo.24868986</span>
+        <h1 aria-level="1">
+          Null-Space Specialist AI, <span class="hero-gradient-text">Verifier Loops &amp; Open Robotics</span>
+        </h1>
+        <p class="lead">
+          JEPA-X trains compact <code>~40 MB</code> domain adapters strictly inside the orthogonal complement <code>ker(V<sub>0</sub>)</code> of general prose, pairs every generation with a real deterministic compiler or physics oracle, and composes independent community specialists linearly on CPU with near-zero forgetting.
+        </p>
+        <div class="cta-row">
+          <a href="#how-it-works" class="btn btn-violet">4 Core Breakthroughs</a>
+          <a href="#robotics" class="btn btn-cyan">Reachy Mini &amp; ControlLM</a>
+          <a href="#challenges" class="btn btn-primary">CHALLENGE-X1..X4</a>
+          <a href="https://huggingface.co/callensxavier" target="_blank" rel="noopener" class="btn btn-ghost">17 Hugging Face Repos &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 CORE BREAKTHROUGHS -->
+    <section id="how-it-works" class="section-tight">
+      <div class="container">
+        <div class="grid-2">
+          <article class="card card-violet">
+            <span class="badge badge-violet" style="width:fit-content;margin-bottom:10px;">1. Zero Catastrophic Forgetting</span>
+            <h3>Orthogonal Null-Space Projection P<sub>0</sub> = I &minus; V<sub>0</sub><sup>T</sup>V<sub>0</sub></h3>
+            <p style="font-size:0.9rem;">
+              We extract the top principal directions <code>V<sub>0</sub></code> of general language (WikiText-2 + LAMBADA) and project every LoRA weight update into <code>ker(V<sub>0</sub>)</code> via <code>ThinProjectedLoRALinear</code>. Measured orthogonality error stays below <code>10<sup>&minus;5</sup></code> (<code>1.41e-7</code> in 6-way fusion), holding prose drift near zero while unprojected online RL collapses.
+            </p>
+            <div class="card-footer"><span class="badge badge-emerald">Machine-checked in JepaLeanMMLeCunSpec.lean (T1&ndash;T30, 0 sorry)</span></div>
+          </article>
+
+          <article class="card card-cyan">
+            <span class="badge badge-cyan" style="width:fit-content;margin-bottom:10px;">2. Deterministic Verifiers, Not Vibes</span>
+            <h3>2-Turn Verifier-in-the-Loop Oracle-GRPO</h3>
+            <p style="font-size:0.9rem;">
+              Instead of guessing from human preference alone, every specialist trains against a real unfakeable oracle: <strong>Lean 4.34.1 / nanoda</strong>, <strong>gcc ASan/UBSan</strong>, <strong>rustc + Verus / Z3 SMT</strong>, <strong>BioPython + Inria GUDHI 3.13</strong>, <strong>rusty-SUNDIALS + SciPy DOP853</strong>, and <strong>Qiskit 2.6 + Stim</strong>. On Turn 2, the router injects exact compiler traces via <code>POST /v2/jepa-x/repair-prompt</code>.
+            </p>
+            <div class="card-footer"><span class="badge badge-cyan">Router API :8094 + OpenAI /v1/chat/completions</span></div>
+          </article>
+
+          <article class="card card-gold">
+            <span class="badge badge-gold" style="width:fit-content;margin-bottom:10px;">3. Theorem T23 CPU Linear Closure</span>
+            <h3>Compose 6 Community ~40 MB Bricks in Seconds</h3>
+            <p style="font-size:0.9rem;">
+              Because all adapters live in the same subspace <code>ker(V<sub>0</sub>)</code>, weighted sums <code>&Sigma; &alpha;<sub>i</sub> B<sub>i</sub> A<sub>i</sub> P<sub>0</sub></code> remain inside <code>ker(V<sub>0</sub>)</code>. Our 6-way 7.6B CPU fusion retains <strong>99.21% SVD energy</strong> at rank 64 (<code>99.96%</code> at rank 128) with pairwise cosine <code>mean|cos| = 0.02385</code>, exporting directly to one <code>4,466.1 MiB</code> Q4_K_M GGUF.
+            </p>
+            <div class="card-footer"><span class="badge badge-gold">E_CPU_4: Sparse Top-2 routing sustains 0.961 cosine at N=24 (6.93x)</span></div>
+          </article>
+
+          <article class="card card-emerald">
+            <span class="badge badge-emerald" style="width:fit-content;margin-bottom:10px;">4. Local &amp; On-Prem DevSecOps Ready</span>
+            <h3>100% Offline Confidentiality or Federated Hive</h3>
+            <p style="font-size:0.9rem;">
+              Banks, hospitals, and engineering teams can run <code>hivemind-jepa-seclm:v2</code> + <code>ASan</code> + <code>PRSecurityScanner</code> strictly offline on a single workstation (~4.5 GB GGUF, zero cloud egress). Meanwhile, open-science contributors exchange only <code>~40 MB</code> adapters over outbound HTTPS.
+            </p>
+            <div class="card-footer"><span class="badge badge-emerald">0 MiB GPU VRAM CPU Embedder (:8096)</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-TURN REPAIR & ROUTER QUICKSTART -->
+    <section class="section" style="background:rgba(14,20,39,0.45);border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow eyebrow-cyan">DEVELOPER WORKFLOW</span>
+            <h2>Local Ollama &amp; 2-Turn Verifier Router (<code>:8094</code>)</h2>
+          </div>
+          <a href="https://github.com/xaviercallens/HiveMind/blob/main/docs/JEPA_X_USER_GUIDE.md" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Full JEPA-X User Guide &rarr;</a>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>1. Pull Quantized GGUF Directly from Hugging Face</h3>
+            <div class="terminal-box gold">
+              <div class="terminal-head"><span>Ollama (100% Local, Private)</span><button type="button" class="copy-btn" data-copy-target="jx-ollama" data-i18n="copy_btn">Copy</button></div>
+              <pre id="jx-ollama" class="terminal-code"># 6-Way Federated JEPA-X v2 Swarm (7.6B Q4_K_M, 4.47 GB)
+ollama run hf.co/callensxavier/jepa-x-swarm-v2-gguf
+
+# Lean 4.34.1 Mathlib4 Prover (7.6B Q4_K_M, 3.00x MiniF2F)
+ollama run hf.co/callensxavier/jepa-leanlm-v3-7b-gguf
+
+# Fast Edge Lean 4 Prover (1.54B Q8_0, 1.57 GB, CPU-friendly)
+ollama run hf.co/callensxavier/jepa-leanlm-v3-1.5b-gguf</pre>
+            </div>
+            <p style="font-size:0.82rem;color:var(--text-muted);margin:0;">
+              Specialist Modelfiles for <code>physlm</code>, <code>rustlm</code>, <code>seclm</code>, <code>biolm</code>, and <code>quantumlm</code> share the same GGUF base with zero duplicate weight download.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>2. Route &amp; Repair with Compiler Diagnostics</h3>
+            <div class="terminal-box cyan">
+              <div class="terminal-head"><span>HTTP JSON API (127.0.0.1:8094)</span><button type="button" class="copy-btn" data-copy-target="jx-router" data-i18n="copy_btn">Copy</button></div>
+              <pre id="jx-router" class="terminal-code"># Auto-select specialist &amp; verifier command (0 MiB GPU VRAM)
+curl -s -X POST http://127.0.0.1:8094/v2/jepa-x/route \
+  -H "Content-Type: application/json" \
+  -d '{"prompt":"Prove energy conservation in Verlet step"}'
+
+# Build Turn-2 surgical repair prompt from oracle failure trace
+curl -s -X POST http://127.0.0.1:8094/v2/jepa-x/repair-prompt \
+  -H "Content-Type: application/json" \
+  -d '{"prompt":"Fix heap overflow","turn1_candidate":"...","verifier_diagnostic":"ASan: heap-buffer-overflow"}'</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPEN ROBOTICS: JEPA-REACHYMINI-v1 & CONTROLLM -->
+    <section id="robotics" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow eyebrow-cyan">OPEN ROBOTICS &amp; CONTINUOUS DYNAMICS</span>
+            <h2>JEPA-ReachyMini-v1 &amp; JEPA-ControlLM</h2>
+            <p class="lead" style="margin:0;">
+              Extending JEPA beyond pixels and tokens into exact continuous physical constraints, tested on Pollen Robotics' 9-DoF <strong>Reachy Mini</strong> digital twin and ready for Hugging Face <code>LeRobot</code>.
+            </p>
+          </div>
+          <a href="https://github.com/xaviercallens/HiveMind/blob/main/docs/REACHY_MINI_JEPA_INTEGRATION.md" target="_blank" rel="noopener" class="btn btn-cyan btn-sm">Reachy Mini Integration Guide &rarr;</a>
+        </div>
+
+        <div class="grid-3">
+          <div class="card card-cyan">
+            <span class="badge badge-cyan" style="width:fit-content;margin-bottom:8px;">CPU Trained &bull; 0 MiB VRAM</span>
+            <h3>Pre-Normalization SIGReg</h3>
+            <p style="font-size:0.86rem;">
+              9-DoF Stewart-Gough parallel head + <code>body_yaw</code> + dual antennas world model trained in <strong>42.48 s on CPU</strong> (<code>latent_dim = 64</code>). Applying Cram&eacute;r-Wold <code>SIGReg</code> pre-normalization achieved <strong>RankMe = 24.433</strong> (<strong>0.0% dead dimensions</strong>, 11.5x over post-norm baseline).
+            </p>
+          </div>
+
+          <div class="card card-emerald">
+            <span class="badge badge-emerald" style="width:fit-content;margin-bottom:8px;">Zero Silent Daemon Clamping</span>
+            <h3>100% Safe CBF-Shielded MPC</h3>
+            <p style="font-size:0.86rem;">
+              Naive head-only policies hit Reachy Mini's <code>|head_yaw &minus; body_yaw| &le; 65&deg;</code> clamp (<code>46.69&deg;</code> gaze error). Pure learned JEPA MPC cuts error to <strong>21.40&deg; (88.9% safe)</strong>; Lagrange-Stewart CBF-shielded JEPA MPC reaches <strong>100% (36/36 safe), 16.09&deg; error at 13.38 ms CPU (~75 Hz)</strong>.
+            </p>
+          </div>
+
+          <div class="card card-violet">
+            <span class="badge badge-violet" style="width:fit-content;margin-bottom:8px;">Sim-to-Real + LeRobot Export</span>
+            <h3>Zero-Drift Friction Personalization</h3>
+            <p style="font-size:0.86rem;">
+              Under <code>1.35x</code> servo friction shift, a tiny <code>ker(V<sub>0</sub>)</code> adapter calibrates with <code>||BAV<sub>0</sub><sup>T</sup>|| = 3.817e-7</code>. Includes native <code>LeRobotDataset</code> export, <code>reachy-mini-daemon --sim</code> (MuJoCo) bridge, and <strong>12/12</strong> <code>JEPA-ControlLM</code> dynamics checks (Acrobot, CBF-CartPole, reach-avoid, powered descent).
+            </p>
+          </div>
+        </div>
+
+        <div class="callout callout-warn" style="margin-top:18px;font-size:0.84rem;">
+          <strong>Honest Scope Note (PR #1158 Audit):</strong> Current <code>JEPA-ReachyMini-v1</code> metrics (including <code>0.9596</code> unsafe-breach AUROC) are <strong>simulation-only</strong> (DOP853 digital twin labelled by the analytical CBF formula). Physical Reachy Mini hardware runs are scheduled in <code>CHALLENGE-X2</code> (milestone M2.3).
+        </div>
+      </div>
+    </section>
+
+    <!-- CHALLENGE-X1..X4 OPEN ALLIANCE -->
+    <section id="challenges" class="section" style="background:rgba(14,20,39,0.45);border-top:1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow eyebrow-gold">OPEN CALL FOR RESEARCHERS, STUDENTS &amp; MAKERS</span>
+            <h2>CHALLENGE-X1 &ndash; X4: Open Alliance (l'X &bull; LeRobot &bull; Mistral &bull; LeCun Track)</h2>
+            <p class="lead" style="margin:0;">
+              Four falsifiable, pre-registered end-of-year scientific challenges open to &Eacute;cole Polytechnique (<code>l'X</code>) students &amp; alumni, Hugging Face <code>LeRobot</code> builders, Mistral Crash Dynamics researchers, and citizen GPU volunteers (<code>0.00 EUR / 0.00 USD</code>).
+            </p>
+          </div>
+          <a href="https://github.com/xaviercallens/HiveMind/blob/main/JEPAXatacaleplan.md" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Read Full 10&rarr;1,000 GPU Plan (EN/FR) &rarr;</a>
+        </div>
+
+        <div class="grid-2">
+          <div class="card card-violet">
+            <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+              <span class="badge badge-violet">CHALLENGE-X1</span>
+              <span class="badge badge-emerald">M1.1 &amp; M1.2 LANDED</span>
+            </div>
+            <h3>Monge-Grassmann Orthogonal Capacity Beyond N = 24</h3>
+            <p style="font-size:0.86rem;">
+              Formalize constructive Welch / Rankin Grassmannian packing bounds in Lean 4 (Theorems T27&ndash;T30, 0 sorry) and certify the exact crossover where static linear fusion yields to Sparse Top-2 + TSV-M routing.
+            </p>
+          </div>
+
+          <div class="card card-cyan">
+            <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+              <span class="badge badge-cyan">CHALLENGE-X2</span>
+              <span class="badge badge-emerald">M2.1 VERIFIED</span>
+            </div>
+            <h3>Reachy Mini Active Perception &amp; Citizen LeRobotDataset</h3>
+            <p style="font-size:0.86rem;">
+              Scale from 12/12 non-clamping DOP853 twin episodes to MuJoCo <code>--sim</code> and physical Reachy Mini hardware, sharing only anonymized <code>ker(V<sub>0</sub>)</code> adapters (zero raw home video uploads).
+            </p>
+          </div>
+
+          <div class="card card-gold">
+            <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+              <span class="badge badge-gold">CHALLENGE-X3</span>
+              <span class="badge badge-emerald">M3.1 LANDED (8/8)</span>
+            </div>
+            <h3>Elastoplastic Conservation Oracle for Mistral Crash Dynamics 1.5B</h3>
+            <p style="font-size:0.86rem;">
+              Pure-NumPy 3D lumped-mesh elastoplastic simulator + 8/8 Clausius-Duhem dissipation, momentum, and energy checks paired with <code>rusty-SUNDIALS</code>, staged for the Jan 2027 open-weight release.
+            </p>
+          </div>
+
+          <div class="card card-emerald">
+            <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+              <span class="badge badge-emerald">CHALLENGE-X4</span>
+              <span class="badge badge-open">M4.2 OPEN &bull; DEC 15 KICKOFF</span>
+            </div>
+            <h3>10&ndash;100 Consumer 8 GB GPU Compute-Matched 4&times;3 Factorial</h3>
+            <p style="font-size:0.86rem;">
+              Compare Arm A (P<sub>0</sub>+SFT+GRPO), Arm B (Unproj JEPA), Arm C1 (P<sub>0</sub>+InfoNCE), and Arm C2 (P<sub>0</sub>+SIGReg) across 3 seeds. Honest M4.2 T4 note: <code>||BAV<sub>0</sub><sup>T</sup>||=8.3e-7</code> met, RankMe 18.6/15.9 (&lt;20 gate still open).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:0;padding-top:0;">
+        <span><a href="index.html">&larr; Back to HiveMind Home</a> &bull; <a href="benchmarks.html">Benchmarks &amp; Audit</a> &bull; <a href="join.html">Join in 60s</a></span>
+        <span>Zenodo JEPA-X v2.0.0: <a href="https://doi.org/10.5281/zenodo.24868986" target="_blank" rel="noopener">10.5281/zenodo.24868986</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

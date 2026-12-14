@@ -1,21 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://hivemindathome.github.io/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
     <loc>https://xaviercallens.github.io/HiveMindatHome.github.io/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>hourly</changefreq>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://xaviercallens.github.io/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>hourly</changefreq>
+    <loc>https://xaviercallens.github.io/HiveMindatHome.github.io/jepa-x.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://xaviercallens.github.io/HiveMindatHome.github.io/benchmarks.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://xaviercallens.github.io/HiveMindatHome.github.io/join.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://xaviercallens.github.io/HiveMindatHome.github.io/ecosystem.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xaviercallens.github.io/HiveMindatHome.github.io/hivemind_at_home_dashboard.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://xaviercallens.github.io/HiveMindatHome.github.io/game.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://xaviercallens.github.io/HiveMindatHome.github.io/webgpu.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hivemindathome.github.io/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
   </url>
 </urlset>

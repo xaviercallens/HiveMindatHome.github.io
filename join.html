@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Project HiveMind in 60s &bull; Ollama, --gamer-whisper, BOINC &amp; Christmas 2026 Campaign</title>
+  <link rel="canonical" href="https://xaviercallens.github.io/HiveMindatHome.github.io/join.html" />
+  <meta name="theme-color" content="#070b18" />
+  <meta name="description" content="Join HiveMind@home in under 60 seconds: run JEPA-X locally via Ollama, connect VS Code/Cursor to OpenRouter, or share your idle 8 GB GPU with --gamer-whisper (&lt;1.5s game preemption, 0.00 EUR / 0.00 USD)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Join Project HiveMind in 60s &bull; --gamer-whisper &amp; Christmas Campaign" />
+  <meta property="og:description" content="Inspectable scripts for Windows 11, Linux, macOS, Docker/BOINC, and Ollama. Zero open ports, &le; 6,656 MiB VRAM, instant &lt;1.5s game preemption." />
+  <meta property="og:url" content="https://xaviercallens.github.io/HiveMindatHome.github.io/join.html" />
+  <meta property="og:image" content="https://xaviercallens.github.io/HiveMindatHome.github.io/cyber-bee-poster.svg" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/cyber-bee-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand-link" href="index.html">
+        <img class="brand-logo" src="assets/img/cyber-bee-logo.svg" alt="HiveMind Cyber-Bee Logo" width="34" height="34" />
+        <span>HiveMind@home</span>
+        <span class="brand-version">v3.6.0</span>
+      </a>
+      <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-expanded="false" aria-controls="site-nav-links">Menu</button>
+      <nav id="site-nav-links" class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="jepa-x.html" data-i18n="nav_jepax">JEPA-X &amp; Robotics</a>
+        <a href="benchmarks.html" data-i18n="nav_benchmarks">Benchmarks &amp; Audit</a>
+        <a href="join.html" class="active" aria-current="page" data-i18n="nav_join">Join in 60s</a>
+        <a href="ecosystem.html" data-i18n="nav_ecosystem">Ecosystem</a>
+        <a href="hivemind_at_home_dashboard.html" data-i18n="nav_dashboard">Live Dashboard</a>
+        <a href="game.html" data-i18n="nav_game">3D Game</a>
+      </nav>
+      <div class="nav-controls">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">ZERO-FRICTION ONBOARDING &bull; PERSONAL HOME HARDWARE ONLY</span>
+        <h1 aria-level="1">Join Project HiveMind <span class="hero-gradient-text">in Under 60 Seconds</span></h1>
+        <p class="lead">
+          Pick the path that fits your machine: run JEPA-X privately with Ollama, connect your IDE to the public gateway, or share your idle 8 GB consumer GPU under <code>--gamer-whisper</code> with zero inbound ports and 1-command clean uninstall.
+        </p>
+
+        <div class="grid-4" style="margin-top:22px;">
+          <div class="card card-emerald">
+            <div class="metric-val emerald">&lt; 1.5 s</div>
+            <div class="metric-label">Instant Game Yield</div>
+            <div class="metric-sub">Detects Steam/games &amp; external GPU load &gt; 15%</div>
+          </div>
+          <div class="card card-gold">
+            <div class="metric-val">&le; 6,656 MiB</div>
+            <div class="metric-label">Hard WDDM VRAM Ceiling</div>
+            <div class="metric-sub">Leaves &ge; 1.5&ndash;2.0 GB free for OS &amp; browser</div>
+          </div>
+          <div class="card card-cyan">
+            <div class="metric-val cyan">&le; 70 &deg;C</div>
+            <div class="metric-label">Quiet Thermal Guard</div>
+            <div class="metric-sub">Auto-pauses at 70 &deg;C, resumes at 64 &deg;C</div>
+          </div>
+          <div class="card card-violet">
+            <div class="metric-val violet">TCP/443</div>
+            <div class="metric-label">Outbound HTTPS Only</div>
+            <div class="metric-sub">Zero inbound router ports or NAT headaches</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SETUP TABS -->
+    <section id="roles" class="section-tight">
+      <div class="container">
+        <h2>Interactive Setup by Platform &amp; Role</h2>
+        <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:16px;">
+          Always inspect scripts before running them. All scripts mirrored under <a href="installers/hivemind_quickstart.py"><code>installers/</code></a> and <a href="boinc/"><code>boinc/</code></a> come directly from <code>xaviercallens/HiveMind</code> v3.6.0.
+        </p>
+
+        <div data-tabs="setup">
+          <div class="tab-bar" role="tablist" aria-label="Setup paths">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="ollama">1. Local Ollama (100% Private)</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="win11">2. Windows 11 (--gamer-whisper)</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="unix">3. Linux / macOS</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="ide">4. IDE / OpenRouter API</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="boinc">5. BOINC Volunteer</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="contrib">6. Code Contributor</button>
+          </div>
+
+          <!-- TAB 1: OLLAMA -->
+          <div class="tab-panel card card-gold" data-panel="ollama">
+            <h3>Run JEPA-X v2 &amp; JEPA-LeanLM v3 Locally (Zero Cloud Egress)</h3>
+            <p style="font-size:0.88rem;">Best for confidential code, local theorem proving, or instant testing without creating any account.</p>
+            <div class="terminal-box gold">
+              <div class="terminal-head"><span>Ollama CLI</span><button type="button" class="copy-btn" data-copy-target="t-ollama" data-i18n="copy_btn">Copy</button></div>
+              <pre id="t-ollama" class="terminal-code"># 6-Way Fused JEPA-X Swarm v2 (7.6B Q4_K_M, 4,466 MiB)
+ollama run hf.co/callensxavier/jepa-x-swarm-v2-gguf
+
+# Lean 4.34.1 Prover (7.6B Q4_K_M, 3.00x MiniF2F)
+ollama run hf.co/callensxavier/jepa-leanlm-v3-7b-gguf
+
+# Fast Edge / CPU-Safe Prover (1.54B Q8_0, 1,570 MiB)
+ollama run hf.co/callensxavier/jepa-leanlm-v3-1.5b-gguf</pre>
+            </div>
+          </div>
+
+          <!-- TAB 2: WINDOWS 11 -->
+          <div class="tab-panel card card-violet" data-panel="win11" hidden>
+            <h3>Native Windows 11 PowerShell Launcher (No WSL2 Required)</h3>
+            <p style="font-size:0.88rem;">Download and read <a href="installers/join_hivemind.ps1"><code>installers/join_hivemind.ps1</code></a> first. Enforces <code>&le; 70 &deg;C</code>, <code>2,048 MiB</code> reserved VRAM, and <code>&lt; 1.5 s</code> Steam/game preemption.</p>
+            <div class="terminal-box violet">
+              <div class="terminal-head"><span>PowerShell (Windows 11)</span><button type="button" class="copy-btn" data-copy-target="t-win11" data-i18n="copy_btn">Copy</button></div>
+              <pre id="t-win11" class="terminal-code"># 1. Download and inspect the official script
+Invoke-WebRequest -Uri "https://xaviercallens.github.io/HiveMindatHome.github.io/installers/join_hivemind.ps1" -OutFile "join_hivemind.ps1"
+Get-Content join_hivemind.ps1 -Head 30
+
+# 2. Quick-Connect IDE (VS Code Continue.dev) in &lt; 60s
+.\join_hivemind.ps1 -Mode Connect -Handle "YourHandle" -WriteContinueConfig
+
+# 3. Check GPU temperature &amp; games, then run GamerWhisper mode
+.\join_hivemind.ps1 -Mode GamerCheck
+.\join_hivemind.ps1 -Mode GamerWhisper -Handle "YourHandle"
+
+# 4. Clean 1-command uninstall anytime
+.\join_hivemind.ps1 -Mode Uninstall</pre>
+            </div>
+          </div>
+
+          <!-- TAB 3: LINUX / MACOS -->
+          <div class="tab-panel card card-cyan" data-panel="unix" hidden>
+            <h3>Linux &amp; macOS Quickstart &amp; --gamer-whisper</h3>
+            <p style="font-size:0.88rem;">Zero third-party dependencies for quick-connect via <a href="installers/hivemind_quickstart.py"><code>hivemind_quickstart.py</code></a>, or full preflight &amp; training via <a href="installers/join_hivemind_campaign.sh"><code>join_hivemind_campaign.sh</code></a>.</p>
+            <div class="terminal-box cyan">
+              <div class="terminal-head"><span>bash (Linux / macOS)</span><button type="button" class="copy-btn" data-copy-target="t-unix" data-i18n="copy_btn">Copy</button></div>
+              <pre id="t-unix" class="terminal-code"># 1. Download and inspect the stdlib-only quickstart assistant
+curl -sSLO https://xaviercallens.github.io/HiveMindatHome.github.io/installers/hivemind_quickstart.py
+curl -sSLO https://xaviercallens.github.io/HiveMindatHome.github.io/installers/hivemind_volunteer_preflight.py
+
+# 2. Run offline hardware preflight (no network calls by default)
+python3 hivemind_volunteer_preflight.py
+
+# 3. Connect or run --gamer-whisper mode (personal home PCs only)
+python3 hivemind_quickstart.py --handle YourHandle
+
+# Or clone the full core repository for OpenTrainer / Producer modes:
+git clone https://github.com/xaviercallens/HiveMind.git &amp;&amp; cd HiveMind
+./scripts/join_hivemind_campaign.sh --gamer-whisper --handle YourHandle</pre>
+            </div>
+          </div>
+
+          <!-- TAB 4: IDE / OPENROUTER -->
+          <div class="tab-panel card card-emerald" data-panel="ide" hidden>
+            <h3>Connect VS Code (Continue), Cursor, Cline, Aider, or Python SDK</h3>
+            <p style="font-size:0.88rem;">Public Gateway is a <strong>Proof of Concept (PoC)</strong>: send only public, non-sensitive prompts. Register at <a href="https://hivemind-openrouter-1003063861791.us-central1.run.app/signup" target="_blank" rel="noopener"><code>/signup</code></a> or <a href="https://hivemind-openrouter-cfhmhmvv5a-uc.a.run.app/noel" target="_blank" rel="noopener"><code>/noel</code></a>.</p>
+            <div class="terminal-box">
+              <div class="terminal-head"><span>OpenAI-Compatible cURL / Producer Shield</span><button type="button" class="copy-btn" data-copy-target="t-ide" data-i18n="copy_btn">Copy</button></div>
+              <pre id="t-ide" class="terminal-code"># Query the public OpenRouter gateway (public non-sensitive prompts only)
+curl -sS https://hivemind-openrouter-cfhmhmvv5a-uc.a.run.app/v1/chat/completions \
+  -H "Authorization: Bearer hm-YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"hivemind/auto","messages":[{"role":"user","content":"Write binary search in Rust."}]}'
+
+# Share your own idle GPU as an inference producer (behind zero-trust shield):
+curl -sSLO https://xaviercallens.github.io/HiveMindatHome.github.io/installers/hivemind_producer_agent.py
+python3 hivemind_producer_agent.py --handle YourHandle</pre>
+            </div>
+          </div>
+
+          <!-- TAB 5: BOINC -->
+          <div class="tab-panel card" data-panel="boinc" hidden>
+            <h3>Berkeley BOINC Volunteer Installers</h3>
+            <p style="font-size:0.88rem;">Inspectable installers live in <a href="boinc/"><code>boinc/</code></a>. Note our honest status: <code>hivemind_boinc_idle_worker.py</code> (updated Dec 2026) performs local CUDA PTX self-check folds and pauses BOINC when gaming; distributed QLoRA training via the standalone BOINC idle worker stays honestly flagged <code>BLOCKED (no_trainer_wired)</code> until OpenTrainer workunits attach.</p>
+            <div class="terminal-box">
+              <div class="terminal-head"><span>Linux / Windows / Docker</span><button type="button" class="copy-btn" data-copy-target="t-boinc" data-i18n="copy_btn">Copy</button></div>
+              <pre id="t-boinc" class="terminal-code"># Linux / macOS (read before running)
+curl -sSLO https://xaviercallens.github.io/HiveMindatHome.github.io/boinc/install_boinc_hivemind_linux.sh
+less install_boinc_hivemind_linux.sh
+bash install_boinc_hivemind_linux.sh "@YourHandle"
+
+# Docker + NVIDIA GPU (change default RPC password; do not expose port 31416)
+docker compose -f boinc/docker-compose.boinc.yml up -d</pre>
+            </div>
+          </div>
+
+          <!-- TAB 6: CONTRIBUTOR -->
+          <div class="tab-panel card card-violet" data-panel="contrib" hidden>
+            <h3>Open-Source Code &amp; Research Contributor Workflow</h3>
+            <p style="font-size:0.88rem;">Every PR passes the 5-Layer <code>PRSecurityScanner</code> (Zero-Stub / Anti-Code-Boubou), 6,940+ pytest suite (&ge;95% coverage gate), Lean 4 build, and CLA check.</p>
+            <div class="terminal-box violet">
+              <div class="terminal-head"><span>Contributor Quickstart</span><button type="button" class="copy-btn" data-copy-target="t-contrib" data-i18n="copy_btn">Copy</button></div>
+              <pre id="t-contrib" class="terminal-code">git clone https://github.com/xaviercallens/HiveMind.git &amp;&amp; cd HiveMind
+uv venv &amp;&amp; uv pip install -e ".[dev]"
+pytest tests/ -q
+python3 -m hivemind.cli.main scan-pr-security
+# Sign the CLA in your PR description:
+# "I have read the CLA Document and I hereby sign the CLA"</pre>
+            </div>
+            <figure class="visual-frame" style="margin:14px 0 0;">
+              <img src="assets/img/hivemind-contributor-workflow.svg" alt="Project HiveMind Contributor Workflow and 5-Layer Security Gate" loading="lazy" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHRISTMAS 2026 CAMPAIGN -->
+    <section id="christmas-campaign" class="section" style="background:rgba(14,20,39,0.45);border-top:1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow eyebrow-gold">PHASE 1 CITIZEN CAMPAIGN &bull; DEC 15, 2026 &ndash; JAN 5, 2027</span>
+            <h2>Help Power the 10&ndash;100 Consumer 8 GB GPU Factorial</h2>
+          </div>
+          <a href="https://github.com/xaviercallens/HiveMind/discussions" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Coordinate in GitHub Discussions &rarr;</a>
+        </div>
+
+        <div class="grid-3">
+          <div class="card card-gold">
+            <h3>Why 10&ndash;100 GPUs Matters</h3>
+            <p style="font-size:0.86rem;">
+              Over 14 holiday nights (~10 hrs/night), even an elastic floor of <strong>10 active 8 GB GPUs</strong> yields <strong>1,400 clean GPU-hours</strong> &mdash; enough to finish our pre-registered 4-arm &times; 3-seed compute-matched JEPA-X factorial with exact paired 95% confidence intervals.
+            </p>
+          </div>
+          <div class="card card-cyan">
+            <h3>Asymmetric 2-Role Design</h3>
+            <p style="font-size:0.86rem;">
+              <strong>Role A (80% fleet):</strong> Consumer 8 GB GPUs mine verified <code>(PASS, Oracle-Rejected Hard-Negative)</code> traces (&lt; 25 KB JSON upload). <strong>Role B (20% fleet):</strong> Train <code>~40 MB</code> <code>ker(V<sub>0</sub>)</code> adapters composed on CPU via Theorem T<sub>23</sub>.
+            </p>
+          </div>
+          <div class="card card-emerald">
+            <h3>Clear Success &amp; Exit Gates</h3>
+            <p style="font-size:0.86rem;">
+              Target: <code>Time-to-First-Key &le; 60 s</code>, <code>ease_rating &ge; 4.2/5</code>, <code>0</code> gaming lag reports, <code>||BAV<sub>0</sub><sup>T</sup>|| &lt; 10<sup>&minus;5</sup></code>, and open publication of every arm (including null/refuted arms) on Zenodo &amp; Hugging Face.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:0;padding-top:0;">
+        <span><a href="index.html">&larr; Back to HiveMind Home</a> &bull; <a href="jepa-x.html">JEPA-X &amp; Robotics</a> &bull; <a href="benchmarks.html">Benchmarks</a></span>
+        <span>Personal home hardware only &bull; 0.00 EUR / 0.00 USD Non-Monetary Charter</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

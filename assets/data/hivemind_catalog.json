@@ -1,0 +1,307 @@
+{
+  "schema": "hivemind.public_portal_catalog/1",
+  "project": "Project HiveMind (HiveMind@home & La Ruche)",
+  "release_version": "v3.6.0",
+  "source_commit": "71f4ef7",
+  "updated_date": "2026-12-14",
+  "license": "AGPL-3.0-or-later (Dual License) / Apache-2.0 (Public Site)",
+  "charter": {
+    "monetary_value": "0.00 EUR / 0.00 USD",
+    "model": "Strictly Non-Monetary Compute-Reciprocity Charter",
+    "privacy_local_ollama": "100% local on-device execution (127.0.0.1:11434 or :8094) — zero data leaves your machine.",
+    "privacy_public_gateway": "Proof of Concept (PoC): volunteer nodes see prompts sent to the public gateway. Send only public, non-sensitive data."
+  },
+  "headline_metrics": {
+    "merged_prs": "1,158+",
+    "seasons": 36,
+    "lean4_total_declarations": 244,
+    "lean4_hivemind_spec": 171,
+    "lean4_jepa_lecun_spec": 73,
+    "lean4_sorry_count": 0,
+    "huggingface_jepa_x_repos": 17,
+    "huggingface_jepa_x_models": 10,
+    "huggingface_jepa_x_datasets": 7,
+    "huggingface_gguf_downloads_snapshot": 1045,
+    "zenodo_archives": 3,
+    "vram_ceiling_mib": 6656,
+    "game_preemption_sla_s": 1.5,
+    "gcp_monthly_budget_usd": 150
+  },
+  "campaign": {
+    "id": "phase1-christmas-2026",
+    "title": "JEPA-X Phase 1 Christmas Scientific Campaign",
+    "window": "2026-12-15 to 2027-01-05",
+    "expires": "2027-01-06",
+    "target_fleet": "10-100 active 8 GB consumer GPUs",
+    "goals": [
+      "Execute compute-matched 4-arm x 3-seed factorial (Arms A, B, C1, C2)",
+      "Collect verified formal and physical rollouts under --gamer-whisper (<= 6,656 MiB VRAM, < 1.5s game yield)",
+      "Close Wave 3 specialist targets and publish all results including negative arms"
+    ]
+  },
+  "live_services": {
+    "public_portal": "https://xaviercallens.github.io/HiveMindatHome.github.io/",
+    "apex_portal": "https://hivemindathome.github.io/",
+    "openrouter_gateway": "https://hivemind-openrouter-cfhmhmvv5a-uc.a.run.app",
+    "openrouter_signup": "https://hivemind-openrouter-1003063861791.us-central1.run.app/signup",
+    "openrouter_noel": "https://hivemind-openrouter-cfhmhmvv5a-uc.a.run.app/noel",
+    "la_ruche_portal": "https://hivemind-at-home-ruche-cfhmhmvv5a-uc.a.run.app",
+    "core_repo": "https://github.com/xaviercallens/HiveMind",
+    "discussions": "https://github.com/xaviercallens/HiveMind/discussions",
+    "wiki": "https://github.com/xaviercallens/HiveMind/wiki",
+    "collaboration_hub": "https://github.com/xaviercallens/HiveMind-AMCP-Collaboration",
+    "huggingface_org": "https://huggingface.co/callensxavier"
+  },
+  "zenodo_publications": [
+    {
+      "id": "jepa-x-suite-v2",
+      "title": "JEPA-X Foundation Suite v2.0.0 — 6-Domain Null-Space Swarm & Verified Specialists",
+      "version": "v2.0.0",
+      "doi": "10.5281/zenodo.24868986",
+      "concept_doi": "10.5281/zenodo.24794365",
+      "url": "https://doi.org/10.5281/zenodo.24868986",
+      "files_verified": "16/16 MD5 verified (0 private tokens)",
+      "peer_reviewed": false
+    },
+    {
+      "id": "jepa-leanlm-monograph-v6",
+      "title": "In Tribute to Yann LeCun: Null-Space-Projected LLM-JEPA, Token-Level CVE DPO & Online Mathlib4 P0-Kernel-GRPO (2.32M to 7.62B)",
+      "version": "v6.0.0",
+      "doi": "10.5281/zenodo.24767491",
+      "concept_doi": "10.5281/zenodo.24683070",
+      "url": "https://doi.org/10.5281/zenodo.24767491",
+      "files_verified": "31/31 MD5 verified",
+      "peer_reviewed": false
+    },
+    {
+      "id": "hivemind-foundation-v4.5.1",
+      "title": "Project HiveMind Foundation Article — Decentralized Consumer-GPU Sparse MoE, DiLoCo & Bi-Layer Honeybee Mesh",
+      "version": "v4.5.1",
+      "doi": "10.5281/zenodo.24682681",
+      "concept_doi": "10.5281/zenodo.23597697",
+      "url": "https://doi.org/10.5281/zenodo.24682681",
+      "files_verified": "100 checksum-verified artifacts",
+      "peer_reviewed": false
+    }
+  ],
+  "ollama_gguf_models": [
+    {
+      "name": "JEPA-X Swarm v2 (7.6B 6-Way Fused)",
+      "quant": "Q4_K_M",
+      "size_mib": 4466.1,
+      "ollama_cmd": "ollama run hf.co/callensxavier/jepa-x-swarm-v2-gguf",
+      "hf_url": "https://huggingface.co/callensxavier/jepa-x-swarm-v2-gguf",
+      "role": "Unified 6-domain ker(V_0) fused swarm (99.21% r=64 SVD energy, mean |cos| = 0.02385, ||BAV0^T|| = 1.41e-7)"
+    },
+    {
+      "name": "JEPA-LeanLM v3 (7.6B Prover)",
+      "quant": "Q4_K_M",
+      "size_mib": 4466.1,
+      "ollama_cmd": "ollama run hf.co/callensxavier/jepa-leanlm-v3-7b-gguf",
+      "hf_url": "https://huggingface.co/callensxavier/jepa-leanlm-v3-7b-gguf",
+      "role": "Lean 4.34.1 Mathlib4 P0-Kernel-GRPO prover (MiniF2F Pass@8 4.2% -> 12.5%, 3.00x Base)"
+    },
+    {
+      "name": "JEPA-LeanLM Edge v3 (1.54B)",
+      "quant": "Q8_0",
+      "size_mib": 1570.3,
+      "ollama_cmd": "ollama run hf.co/callensxavier/jepa-leanlm-v3-1.5b-gguf",
+      "hf_url": "https://huggingface.co/callensxavier/jepa-leanlm-v3-1.5b-gguf",
+      "role": "Fast CPU/Edge Lean 4 prover & premise scorer (0 MiB GPU VRAM capable)"
+    }
+  ],
+  "jepa_x_specialists_audit_2026_12_14": [
+    {
+      "id": "jepa-x-swarm",
+      "name": "JEPA-X Swarm v2 (6-Way T23 Fusion)",
+      "domain": "Multi-Domain Fusion (CPU 0 MiB VRAM)",
+      "oracle": "P0 norm + 6 domain verifiers",
+      "hf_repo": "callensxavier/jepa-x-swarm-fused-v1",
+      "honest_metric": "99.21% r=64 energy (99.96% r=128), mean |cos|=0.02385, ||BAV0^T||=1.41e-7",
+      "audit_status": "verified",
+      "audit_note": "CPU-fused Q4_K_M GGUF (4,466.1 MiB). Note E_CPU_4: uniform T23 degrades by N=24; Sparse Top-2 routing recovers 0.9610 cosine (6.93x)."
+    },
+    {
+      "id": "jepa-seclm",
+      "name": "JEPA-SecLM v2",
+      "domain": "Cybersecurity / C-ASan / Python CWE",
+      "oracle": "gcc -fsanitize=address,undefined + PoC tests + PRSecurityScanner",
+      "hf_repo": "callensxavier/jepa-seclm-v1",
+      "honest_metric": "Clean dedup CVE AUROC 0.9257 [0.897, 0.951] (Run 7C: 0.9671); Reviewer 95.0%; Patcher 81.80/100 (75% Pass@8)",
+      "audit_status": "met",
+      "audit_note": "Holds up after removing 55 near-duplicate test pairs (145 clean pairs, PR #1158). Patcher gaps: cwe787, cwe611."
+    },
+    {
+      "id": "jepa-leanlm",
+      "name": "JEPA-LeanLM v3",
+      "domain": "Formal Proofs (Lean 4.34.1 / Mathlib4)",
+      "oracle": "lake env lean + nanoda kernel",
+      "hf_repo": "callensxavier/jepa-leanlm-v3",
+      "honest_metric": "MiniF2F Pass@8 4.2% -> 12.5% (3.00x Base, 7.6B); Trap v3 AUROC 0.6085 [0.554, 0.665]",
+      "audit_status": "open",
+      "audit_note": "Old 40-trap 0.92 AUROC retired on 2026-12-13 (27/40 were 2 fixed strings). Next: train against all 4 varied Trap v3 families."
+    },
+    {
+      "id": "jepa-rustlm",
+      "name": "JEPA-RustLM / Verus v2",
+      "domain": "Verified Systems Rust & SMT",
+      "oracle": "rustc + Verus / Z3 SMT + cargo test",
+      "hf_repo": "callensxavier/jepa-rustlm-verus-v1",
+      "honest_metric": "97.60 / 100 composite (100% Verus+Z3 T2, 95.83% HumanEval-rs)",
+      "audit_status": "partial",
+      "audit_note": "-0.40 pt to 98.0% target; Wave 3 polite-GPU completion queued."
+    },
+    {
+      "id": "jepa-physlm",
+      "name": "JEPA-PhysLM v2",
+      "domain": "Differential Physics & rusty-SUNDIALS",
+      "oracle": "rusty-SUNDIALS + SciPy DOP853 + SymPy",
+      "hf_repo": "callensxavier/jepa-physlm-sundials-v1",
+      "honest_metric": "90.55 / 100 composite (8 tasks, single draw); Sym R@5 = 95.31%",
+      "audit_status": "to-verify",
+      "audit_note": "To be re-scored with 5 seeds in Dec 2026 audit loop; opposite finding: phys_test_kepler_conservation."
+    },
+    {
+      "id": "jepa-biolm",
+      "name": "JEPA-BioLM v2",
+      "domain": "Genomics & Topological Data Analysis",
+      "oracle": "BioPython + Inria GUDHI 3.13 + Lean 4 genetics",
+      "hf_repo": "callensxavier/jepa-biolm-v1",
+      "honest_metric": "85.48 (5-seed mean); Amendment B1: 78.30 (NOT MET, not promoted)",
+      "audit_status": "open",
+      "audit_note": "2026-12-13 audit clarified earlier 94.84 was best of 5 draws. Target >= 89 on >= 12 validation tasks."
+    },
+    {
+      "id": "jepa-quantumlm",
+      "name": "JEPA-QuantumLM v2",
+      "domain": "Quantum Circuits & QEC Stabilizers",
+      "oracle": "Qiskit 2.6 + Stim 1.16 + QuTiP 5.3",
+      "hf_repo": "callensxavier/jepa-quantumlm-v1",
+      "honest_metric": "51.41 (5-seed mean; 36.41 model-dependent + 15 file-presence checks)",
+      "audit_status": "caveat",
+      "audit_note": "Caveat explicitly disclosed in PR #1158; replacing file-presence points with pure local unitary checks."
+    },
+    {
+      "id": "jepa-reachy-mini",
+      "name": "JEPA-ReachyMini-v1 & ControlLM",
+      "domain": "Open Robotics 9-DoF World Model & Continuous Dynamics",
+      "oracle": "DOP853 Twin + Analytical Lagrange-Stewart CBF + MuJoCo daemon",
+      "hf_repo": "xaviercallens/HiveMind (src/hivemind/jepa/reachy_mini_jepa.py)",
+      "honest_metric": "RankMe 24.433 (0% dead dims, CPU 0 MiB VRAM); 100% (36/36) safe CBF MPC at 13.38 ms (~75 Hz); ControlLM 12/12",
+      "audit_status": "sim-verified",
+      "audit_note": "Simulation-verified (DOP853 twin & MuJoCo bridge ready); physical Reachy Mini validation scheduled in CHALLENGE-X2."
+    }
+  ],
+  "challenges": [
+    {
+      "id": "CHALLENGE-X1",
+      "title": "Constructive Monge-Grassmann Orthogonal Capacity Bounds Beyond N=24",
+      "partner": "École Polytechnique (l'X) & Formal Math Community",
+      "status": "M1.1 & M1.2 Landed (Lean 4 T27-T30, Welch-Grassmann bounds, 0 sorry)"
+    },
+    {
+      "id": "CHALLENGE-X2",
+      "title": "Lagrange-Stewart Non-Clamping Active Perception on Reachy Mini",
+      "partner": "Pollen Robotics & Hugging Face LeRobot Makers",
+      "status": "M2.1 Verified (12/12 DOP853 episodes, 0 silent clamp breaches, LeRobotDataset export)"
+    },
+    {
+      "id": "CHALLENGE-X3",
+      "title": "Elastoplastic Conservation & Dissipation Oracle Bridge",
+      "partner": "Mistral Crash Dynamics 1.5B (Open Weights Jan 2027)",
+      "status": "M3.1 Landed (8/8 Clausius-Duhem / momentum / energy audit tasks GREEN)"
+    },
+    {
+      "id": "CHALLENGE-X4",
+      "title": "Citizen 10-100 Consumer 8 GB GPU Federation (~40 MB P0 Bricks + Pre-Norm SIGReg)",
+      "partner": "HiveMind@Home Citizens & Yann LeCun / Randall Balestriero Research Track",
+      "status": "M4.1 Landed; M4.2 T4 half ||BAV0^T||=8.3e-7 met, RankMe 18.6/15.9 (<20 gate open); Phase 1 kicks off Dec 15"
+    }
+  ],
+  "ecosystem_repos": [
+    {
+      "name": "xaviercallens/HiveMind",
+      "category": "core",
+      "role": "Core Engine, JEPA-X v2, OpenRouter Gateway, BOINC/OpenTrainer, Lean 4 Specs & 6,940+ Tests",
+      "url": "https://github.com/xaviercallens/HiveMind"
+    },
+    {
+      "name": "xaviercallens/HiveMindatHome.github.io",
+      "category": "core",
+      "role": "Public Promotional Portal, 5-Language Hub, Honest Audit Scorecard, Installers & Playable Games",
+      "url": "https://github.com/xaviercallens/HiveMindatHome.github.io"
+    },
+    {
+      "name": "xaviercallens/HiveMind-AMCP-Collaboration",
+      "category": "core",
+      "role": "Unified Cross-Project Collaboration Hub (AMCP v1.5, SocrateAI, GWAYA, OptimalEnergyAI, x* Bridges)",
+      "url": "https://github.com/xaviercallens/HiveMind-AMCP-Collaboration"
+    },
+    {
+      "name": "xaviercallens/HiveMind.wiki",
+      "category": "core",
+      "role": "13-Page Technical Wiki for Human Contributors & Autonomous AI Agents",
+      "url": "https://github.com/xaviercallens/HiveMind/wiki"
+    },
+    {
+      "name": "xaviercallens/CrowdGPT",
+      "category": "federation",
+      "role": "Joint Volunteer Distributed Training Federation (Crowd-v1 & Multi-Krum Synergy)",
+      "url": "https://github.com/xaviercallens/CrowdGPT"
+    },
+    {
+      "name": "xaviercallens/AutoevolveAI",
+      "category": "science",
+      "role": "ANSE Energy-Based Neuro-Symbolic Architecture & Independent Lean Kernel Verifier",
+      "url": "https://github.com/xaviercallens/AutoevolveAI"
+    },
+    {
+      "name": "xaviercallens/GWAYA-GwenLayaOpenModel",
+      "category": "science",
+      "role": "Fail-Closed Zero-Stub AST Gate, Selective Abstention & Sample-and-Repair Loop",
+      "url": "https://github.com/xaviercallens/GWAYA-GwenLayaOpenModel"
+    },
+    {
+      "name": "xaviercallens/triangular-universal-optimality-lean",
+      "category": "science",
+      "role": "OptimalEnergyAI — A2 & Gosset E8 Universal Optimality Lattice Quantizers",
+      "url": "https://github.com/xaviercallens/triangular-universal-optimality-lean"
+    },
+    {
+      "name": "xaviercallens/SocrateAI-Lean-Lib",
+      "category": "science",
+      "role": "Formal Lean 4 Scientific Library (14 Domains, 40+ Modules, 0 sorry, Kernel-Verified)",
+      "url": "https://github.com/xaviercallens/SocrateAI-Lean-Lib"
+    },
+    {
+      "name": "xaviercallens/rusty-SUNDIALS",
+      "category": "science",
+      "role": "Pure-Rust CVODE/IDA Stiff ODE/DAE Solver & Physics Oracle for JEPA-PhysLM",
+      "url": "https://github.com/xaviercallens/rusty-SUNDIALS"
+    },
+    {
+      "name": "xaviercallens/OpenAI-NSE-Epistemic-Audit",
+      "category": "science",
+      "role": "Thermodynamic & Knudsen Epistemic Audit Catching Physically Vacuous Proofs",
+      "url": "https://github.com/xaviercallens/OpenAI-NSE-Epistemic-Audit"
+    },
+    {
+      "name": "xaviercallens/xLayerStoRm",
+      "category": "bridge",
+      "role": "Double-Buffered PCIe MoE Expert Streaming under <= 1,536 MiB VRAM",
+      "url": "https://github.com/xaviercallens/xLayerStoRm"
+    },
+    {
+      "name": "xaviercallens/xensorSharp",
+      "category": "bridge",
+      "role": "Native Cross-Platform .NET GGUF Worker (Windows/macOS/Linux/iOS, Zero WSL2)",
+      "url": "https://github.com/xaviercallens/xensorSharp"
+    },
+    {
+      "name": "xaviercallens/xlaya",
+      "category": "bridge",
+      "role": "Single-Pass Non-Autoregressive System-1 Router (100+ Languages)",
+      "url": "https://github.com/xaviercallens/xlaya"
+    }
+  ]
+}
